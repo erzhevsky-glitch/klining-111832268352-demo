@@ -201,3 +201,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
   .s-dock .s-btn { flex: 1; min-height: 48px; font-size: .88rem; padding: 0 .9em; white-space: nowrap; }
   .s-dock .s-btn:first-child { flex: 1.7; }
 }
+
+.s-work-photos { padding-top: 0; }
+.s-work-photos img { aspect-ratio: 1; object-fit: contain; background: var(--c-surface); }
+@media (max-width: 767px) { .s-work-photos { grid-template-columns: 1fr; } }
